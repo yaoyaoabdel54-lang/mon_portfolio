@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Abdel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 10%;
+            background: #111c30;
+        }
+        
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        
+        nav a:hover {
+            color: #38bdf8;
+        }
+        
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 60px 10%;
+        }
+        
+        .hero-content {
+            max-width: 650px;
+        }
+        
+        .hero h3 {
+            color: #38bdf8;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+        
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+        
+        .hero p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        
+        section {
+            padding: 70px 10%;
+        }
+        
+        h2 {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 35px;
+            color: #38bdf8;
+        }
+        
+        .about {
+            text-align: center;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+        
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+        
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+        
+        .skills {
+            text-align: center;
+            line-height: 3;
+        }
+        
+        .skills span {
+            background: #1e293b;
+            padding: 12px 20px;
+            margin: 8px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        
+        .contact {
+            text-align: center;
+            line-height: 2;
+        }
+        
+        footer {
+            background: #111c30;
+            padding: 25px;
+            text-align: center;
+            color: #94a3b8;
+        }
+        
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+            nav a {
+                margin: 8px;
+                font-size: 13px;
+            }
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ABDEL.DEV</div>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h3>Bonjour, bienvenue sur mon portfolio</h3>
+            <h1>Je suis Yao Yao Abdel</h1>
+            <h3>Étudiant BTS IDA | Développeur en formation</h3>
+
+            <p>
+                Passionné par l'informatique et le développement web, je crée des sites internet et des applications modernes. Mon objectif est de devenir un développeur Full Stack.
+            </p>
+
+            <a href="#projets" class="btn">Découvrir mes projets</a>
+        </div>
+    </section>
+
+    <section id="apropos">
+        <h2>À propos de moi</h2>
+
+        <div class="about">
+            <p>
+                Je suis étudiant en deuxième année de BTS Informatique Développeur d'Applications (IDA). Je développe progressivement mes compétences en programmation, bases de données et développement web.
+            </p>
+        </div>
+    </section>
+
+    <section id="projets">
+        <h2>Mes projets</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>ABDEL PRÉPA</h3>
+                <p>
+                    Une plateforme de formation et de préparation pour les étudiants.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>ABDEL TALENTS</h3>
+                <p>
+                    Un projet de plateforme professionnelle pour valoriser les talents.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>ABDEL MOYENNE</h3>
+                <p>
+                    Une application de gestion des notes et de calcul des moyennes scolaires.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="competences">
+        <h2>Mes compétences</h2>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>PHP</span>
+            <span>Laravel</span>
+            <span>MySQL</span>
+            <span>Merise</span>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Me contacter</h2>
+
+        <div class="contact">
+            <p>Vous souhaitez échanger avec moi ?</p>
+            <p>Email : yaoyaoabdel54@gmail.com</p>
+            <p>je reside à Abidjan</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ABDEL.DEV - Tous droits réservés</p>
+    </footer>
+
+</body>
+
+</html>
